@@ -26,12 +26,12 @@
 - **iPhone Safari**：點下方「分享」→「加入主畫面」
 - **Android Chrome**：點右上角選單 →「安裝應用程式」
 
-### 2. 兩人同步資料的兩種方式
-- **零設定 LINE 同步包**：點右上角人像圖示 →「匯出共用同步檔」透過 LINE 傳給先生，對方點「匯入對方同步檔」即可自動合併不重複。
-- **即時雲端同步（Firebase）**：
-  1. 至 [Firebase Console](https://console.firebase.google.com/) 建立免費專案並啟用 **Realtime Database**。
-  2. 複製資料庫網址（例如 `https://xxx.asia-southeast1.firebasedatabase.app`）。
-  3. 夫妻兩支手機都在右上角設定填入相同網址與自訂房號（如 `HK-LOVE-2026`），即可即時同步！
+### 2. 兩人即時同步設定（只需設定一次！）
+- **即時雲端雙向同步（Firebase，推薦）**：
+  1. 至 [Firebase Console](https://console.firebase.google.com/) 建立免費專案，進入「建構 → **Realtime Database**」建立資料庫（地區選新加坡 `asia-southeast1`，規則選測試模式）。
+  2. 複製資料庫網址（例如 `https://xxx-default-rtdb.asia-southeast1.firebasedatabase.app`），貼到 App 右上角設定裡並自訂一組房號（例如 `HK-LOVE-2026`），點「立即連線並同步」。
+  3. 點 **「🔗 複製邀請連結給先生」** 貼到 LINE，先生點開即自動綁定房號與「先生」身分，雙方記帳、收據與行程照片縮圖每 8 秒自動雙向合併不互蓋！
+- **備用：LINE 離線同步包**：沒有網路時也可隨時匯出／匯入 JSON 備份檔或複製文字結算摘要。
 
 ### 3. 開啟 AI 真實收據 OCR 與照片景點／字幕辨識（選填）
 前往 [Google AI Studio](https://aistudio.google.com/apikey) 申請免費 Gemini API Key，貼到 App 右上角設定的「Gemini API Key」欄位即可（金鑰僅儲存於您的手機本機）。

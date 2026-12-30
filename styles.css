@@ -160,12 +160,14 @@ body::before {
 
 .brand-sub {
   font-size: 11px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing: 0.04em;
   color: var(--ink-muted);
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .sync-dot {
@@ -174,6 +176,7 @@ body::before {
   border-radius: 50%;
   background: var(--tram-green);
   display: inline-block;
+  flex-shrink: 0;
 }
 
 .sync-dot.local {
@@ -183,7 +186,8 @@ body::before {
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+  flex-shrink: 0;
 }
 
 /* Couple Switcher Pill */
@@ -195,6 +199,7 @@ body::before {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-pill);
   gap: 2px;
+  flex-shrink: 0;
 }
 
 .couple-btn {
@@ -204,13 +209,14 @@ body::before {
   font-family: var(--font-sans);
   font-size: 12px;
   font-weight: 500;
-  padding: 5px 11px;
+  padding: 5px 9px;
   border-radius: var(--radius-pill);
   cursor: pointer;
   transition: all 0.2s ease;
   display: flex;
   align-items: center;
   gap: 4px;
+  white-space: nowrap;
 }
 
 .couple-btn.active {
@@ -1043,17 +1049,17 @@ body::before {
 .keypad {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 8px;
+  gap: 6px;
 }
 
 .key-btn {
-  height: 52px;
-  border-radius: 14px;
+  height: 44px;
+  border-radius: 12px;
   border: 1px solid var(--border-subtle);
   background: var(--bg-card);
   color: var(--ink-primary);
   font-family: var(--font-sans);
-  font-size: 19px;
+  font-size: 18px;
   font-weight: 600;
   cursor: pointer;
   box-shadow: 0 1px 2px rgba(29, 27, 24, 0.04);
