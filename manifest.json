@@ -1,0 +1,19 @@
+{
+  "name": "港島紀行 · 兩人香港旅記",
+  "short_name": "港島紀行",
+  "description": "專為夫妻共用設計的質感香港旅遊記錄 App：收據拍照辨識記帳、快速港幣台幣匯率換算、照片行程辨識與影片剪輯分鏡。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F2EB",
+  "theme_color": "#1B4D3E",
+  "lang": "zh-Hant",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
