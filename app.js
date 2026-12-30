@@ -84,179 +84,8 @@
     metaUpdatedAt: 0,
     deleted: {},
     activeUser: 'wife',
-    expenses: [
-      {
-        id: 'exp-seed-flight',
-        merchant: '台北 ⇄ 香港 兩人來回機票',
-        currency: 'TWD',
-        amountTwd: 15600,
-        amountHkd: 3732.1,
-        isExchange: false,
-        category: '機票',
-        payment: '台幣刷卡',
-        payer: 'husband',
-        day: '行前預訂',
-        location: '航空公司官網',
-        note: '早去晚回含托運行李',
-        time: '10:00',
-        receiptId: null,
-        receiptThumb: null,
-        createdAt: '2026-12-10T10:00:00'
-      },
-      {
-        id: 'exp-seed-hotel',
-        merchant: '港島海景精品飯店（3 晚）',
-        currency: 'TWD',
-        amountTwd: 14200,
-        amountHkd: 3397.1,
-        isExchange: false,
-        category: '住宿',
-        payment: '台幣刷卡',
-        payer: 'wife',
-        day: '行前預訂',
-        location: '上環 / 中環',
-        note: '已刷台幣預付含早餐',
-        time: '10:20',
-        receiptId: null,
-        receiptThumb: null,
-        createdAt: '2026-12-12T10:20:00'
-      },
-      {
-        id: 'exp-seed-disney',
-        merchant: '香港迪士尼樂園門票（2 人）',
-        currency: 'TWD',
-        amountTwd: 5680,
-        amountHkd: 1358.9,
-        isExchange: false,
-        category: '迪士尼／門票',
-        payment: '線上預付',
-        payer: 'wife',
-        day: '行前預訂',
-        location: 'Klook',
-        note: '含入園預約',
-        time: '11:00',
-        receiptId: null,
-        receiptThumb: null,
-        createdAt: '2026-12-15T11:00:00'
-      },
-      {
-        id: 'exp-seed-fx',
-        merchant: '台灣銀行臨櫃兌換港幣現金',
-        currency: 'TWD',
-        amountTwd: 12540,
-        amountHkd: 3000,
-        isExchange: true,
-        exchangeRate: 4.18,
-        category: '兌換外幣',
-        payment: '線上預付',
-        payer: 'husband',
-        day: '行前預訂',
-        location: '台灣銀行',
-        note: '公費港幣現鈔（匯率 4.18）',
-        time: '14:00',
-        receiptId: null,
-        receiptThumb: null,
-        createdAt: '2026-12-20T14:00:00'
-      },
-      {
-        id: 'exp-seed-1',
-        merchant: '蘭芳園・絲襪奶茶與菠蘿油',
-        currency: 'HKD',
-        amountHkd: 124,
-        amountTwd: 518,
-        isExchange: false,
-        category: '美食',
-        payment: '公費港幣現金',
-        payer: 'pool',
-        day: 'Day 1',
-        location: '中環結志街',
-        note: '經典港式早茶，公費現鈔支付',
-        time: '09:30',
-        receiptId: null,
-        receiptThumb: './assets/breakfast.jpg',
-        createdAt: '2026-12-26T09:30:00'
-      },
-      {
-        id: 'exp-seed-3',
-        merchant: '中環茶樓・手工港式點心',
-        currency: 'HKD',
-        amountHkd: 386,
-        amountTwd: 1613,
-        isExchange: false,
-        category: '美食',
-        payment: '海外刷卡',
-        payer: 'husband',
-        day: 'Day 1',
-        location: '中環 Central',
-        note: '晶瑩鮮蝦餃、魚子燒賣、青瓷壺泡普洱',
-        time: '13:20',
-        receiptId: null,
-        receiptThumb: './assets/dimsum.jpg',
-        createdAt: '2026-12-26T13:20:00'
-      }
-    ],
-    photos: [
-      {
-        id: 'pho-seed-1',
-        day: 'Day 1',
-        time: '09:24',
-        timeSlot: '晨間散步',
-        location: '中環蘭芳園・擺花街',
-        district: '中環 Central',
-        shotType: '美食特寫',
-        duration: 2.5,
-        picked: true,
-        uploader: 'wife',
-        caption: '香港第一口：冰火菠蘿油遇上微苦絲襪奶茶，老瓷磚桌上的晨光剛剛好。',
-        src: './assets/breakfast.jpg',
-        idbKey: null
-      },
-      {
-        id: 'pho-seed-2',
-        day: 'Day 1',
-        time: '13:15',
-        timeSlot: '午間饗宴',
-        location: '中環老派茶樓・一盅兩件',
-        district: '中環 Central',
-        shotType: '美食特寫',
-        duration: 2.5,
-        picked: true,
-        uploader: 'husband',
-        caption: '掀開竹籠的蒸氣特寫——放進 Vlog 第二段搭配輕快爵士鼓點。',
-        src: './assets/dimsum.jpg',
-        idbKey: null
-      },
-      {
-        id: 'pho-seed-3',
-        day: 'Day 1',
-        time: '16:40',
-        timeSlot: '午後漫遊',
-        location: '中環叮叮車・德輔道中',
-        district: '中環 Central',
-        shotType: '散步街景',
-        duration: 3.5,
-        picked: true,
-        uploader: 'wife',
-        caption: '綠色雙層電車緩緩駛過老騎樓與玻璃幕牆之間，保留現場叮叮聲做轉場。',
-        src: './assets/tram.jpg',
-        idbKey: null
-      },
-      {
-        id: 'pho-seed-4',
-        day: 'Day 1',
-        time: '18:35',
-        timeSlot: '暮色黃金時刻',
-        location: '尖沙咀維多利亞港・天星碼頭',
-        district: '尖沙咀 Tsim Sha Tsui',
-        shotType: '夜景收尾',
-        duration: 5.0,
-        picked: true,
-        uploader: 'husband',
-        caption: '藍調時刻搭天星小輪橫渡維港，海面碎金燈影最適合當整支影片結尾字幕畫面。',
-        src: './assets/harbour.jpg',
-        idbKey: null
-      }
-    ]
+    expenses: [],
+    photos: []
   };
 
   let state = loadState();
@@ -283,13 +112,31 @@
       const raw = localStorage.getItem(STORAGE_KEY);
       if (!raw) return structuredClone(DEFAULT_STATE);
       const parsed = JSON.parse(raw);
+      const deleted = parsed.deleted && typeof parsed.deleted === 'object' ? { ...parsed.deleted } : {};
+      const nowTs = Date.now();
+      const rawExpenses = Array.isArray(parsed.expenses) ? parsed.expenses : [];
+      const rawPhotos = Array.isArray(parsed.photos) ? parsed.photos : [];
+      const expenses = rawExpenses.filter((e) => {
+        if (String(e?.id || '').startsWith('exp-seed-')) {
+          deleted[e.id] = deleted[e.id] || nowTs;
+          return false;
+        }
+        return true;
+      });
+      const photos = rawPhotos.filter((p) => {
+        if (String(p?.id || '').startsWith('pho-seed-')) {
+          deleted[p.id] = deleted[p.id] || nowTs;
+          return false;
+        }
+        return true;
+      });
       return {
         settings: { ...DEFAULT_STATE.settings, ...(parsed.settings || {}) },
         metaUpdatedAt: Number(parsed.metaUpdatedAt) || 0,
-        deleted: parsed.deleted && typeof parsed.deleted === 'object' ? parsed.deleted : {},
+        deleted,
         activeUser: parsed.activeUser || 'wife',
-        expenses: Array.isArray(parsed.expenses) ? parsed.expenses : structuredClone(DEFAULT_STATE.expenses),
-        photos: Array.isArray(parsed.photos) ? parsed.photos : structuredClone(DEFAULT_STATE.photos)
+        expenses,
+        photos
       };
     } catch (_) {
       return structuredClone(DEFAULT_STATE);
